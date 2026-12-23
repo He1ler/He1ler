@@ -9,11 +9,12 @@ new hires and work with international publishers.
 
 ## Selected work
 
-- **Countryballs: Power Protocol** (Steam, Android, iOS): took over the whole project after a rough launch. Steam reviews
-  went from 50% positive in the launch quarter to 89% in 2026; the mobile edition passed 500K installs on Google Play.
+- **Countryballs: Power Protocol** (Steam, Android, iOS): launched to the publisher's plan at 50% positive Steam reviews.
+  Then the whole project switched to my plan; 89% of its 2026 Steam reviews are positive, and the mobile edition passed
+  500K installs on Google Play.
+- **NWO - Anarchy Collapsed** (Steam, pre-release): grand strategy with diplomacy, influence and army AI.
 - **Math Solitaire** (Android, iOS): 10K+ installs and 4.7★ on Google Play, playable ads and ad creatives for user
   acquisition, Android ANR rate cut to 0.39%.
-- **NWO - Anarchy Collapsed** (Steam, pre-release): grand strategy with diplomacy, influence and army AI.
 - **Earlier work** for Winaaagame: Android hyper-casual and casual games, several with 10K+ installs.
 
 Case studies and gameplay clips are on the [portfolio](https://he1ler.github.io).
