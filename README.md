@@ -1,33 +1,33 @@
 # Denys Korolchuk — Lead Unity Developer
 
-Mobile and PC games in Unity and C#: gameplay, UI, monetization and releases. 5+ years, 30+ games shipped and prototyped,
-teams of developers and artists, work with international publishers.
+Mobile and PC games in Unity and C#: gameplay, UI, monetization and releases. 5+ years, 30+ games shipped and prototyped.
+I lead cross-functional teams (developers, artists, game and level designers, QA and HR), run technical interviews for
+new hires and work with international publishers.
 
 **[Portfolio and showreel](https://he1ler.github.io)** · **[CV](https://he1ler.github.io/cv.html)** ·
 **[LinkedIn](https://www.linkedin.com/in/denys-korolchuck-a58bb516b/)**
 
-## Shipped work
+## Selected work
 
-| Game | Platforms | Public numbers (Dec 2026) |
-|---|---|---|
-| [Countryballs: Power Protocol](https://store.steampowered.com/app/3780060/) | Steam, Android, iOS | Took it over after a rough launch: Steam reviews from 50% positive in the launch quarter to 89% in 2026; 500K+ installs on Google Play |
-| [Math Solitaire](https://play.google.com/store/apps/details?id=com.rg.math.solitaire) | Android, iOS | 10K+ installs, 4.7★ on Google Play; Android ANR rate cut to 0.39% |
-| [Tinyfront: Battle Cards](https://play.google.com/store/apps/details?id=com.rg.tinyfront) | Android, iOS, Web | Tactics card game with auto-battles, 12 arenas and a full meta game |
-| [Grid Guardians](https://play.google.com/store/apps/details?id=com.grid.guardians) | Android, iOS | 5K+ installs, 4.4★ on the App Store |
-| Android hits for Winaaagame | Android | Aircraft Hunter 3D, Gas Station Simulator, Lost at Ocean, Scale Master 3D: 10K+ installs each |
+- **Countryballs: Power Protocol** (Steam, Android, iOS): took over the whole project after a rough launch. Steam reviews
+  went from 50% positive in the launch quarter to 89% in 2026; the mobile edition passed 500K installs on Google Play.
+- **Math Solitaire** (Android, iOS): 10K+ installs and 4.7★ on Google Play, playable ads and ad creatives for user
+  acquisition, Android ANR rate cut to 0.39%.
+- **NWO - Anarchy Collapsed** (Steam, pre-release): grand strategy with diplomacy, influence and army AI.
+- **Earlier work** for Winaaagame: Android hyper-casual and casual games, several with 10K+ installs.
 
-Gameplay clips and case studies for all of them are on the [portfolio](https://he1ler.github.io).
+Case studies and gameplay clips are on the [portfolio](https://he1ler.github.io).
 
 ## How I work with AI
 
-- **Agent teams in 9 game projects** (Claude Code, OpenAI Codex): a tech-lead agent plans and delegates to specialists;
-  every change passes builds, tests and an independent review before I approve it.
-- **29 custom skills:** Figma screen to Unity hierarchy, Unity debugging, Android build triage, repair of merge-corrupted
+- **Agent teams in 10+ game projects** (Claude Code, OpenAI Codex, Google Gemini and other tools): a tech-lead agent plans
+  and delegates to specialists; every change passes builds, tests and an independent review before I approve it.
+- **30+ custom skills:** Figma screen to Unity hierarchy, Unity debugging, Android build triage, repair of merge-corrupted
   prefabs, balance docs with verified Excel calculators, competitor teardowns turned into a prioritized backlog.
 - **AiAdjutant**, my own Windows workbench (.NET, TypeScript, SQLite) for Claude Code and Codex sessions: task board, branch
   per task, build checks, cross-model review and delivery only after approval. 1,100+ automated tests; private, in development.
 
 ## Stack
 
-Unity 6 · C# · Zenject · UniTask · R3 · Spine · DOTween · Addressables · URP · Shader Graph · Firebase · LevelPlay ·
-AppLovin MAX · Claude Code · Codex · MCP for Unity
+Unity 6 · C# · .NET · Zenject · UniTask · R3 · Burst · Spine · DOTween · Addressables · URP · Shader Graph · Firebase ·
+LevelPlay · AppLovin MAX · Claude Code · Codex · Gemini · MCP for Unity
